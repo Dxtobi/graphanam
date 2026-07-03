@@ -1,0 +1,480 @@
+{
+  "title": "The Invisible Infrastructure: Banking Systems & Money Transfer",
+  "fps": 30,
+  "resolution": "1080p",
+  "theme": "dark_minimal",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": "Opening Title",
+      "description": "Every time you send money, an invisible infrastructure of software, databases, and networks coordinates the transfer across multiple institutions. Let's explore what really happens under the hood.",
+      "duration": 7,
+      "transition": "fade",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#0a1628] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🏦 The Invisible Infrastructure",
+          "level": "h1",
+          "alignment": "center",
+          "gradient": "from-blue-400 via-cyan-400 to-emerald-400"
+        },
+        {
+          "type": "text",
+          "text": "How Money Moves Between Banks & The Software That Powers It",
+          "fontSize": "xl",
+          "alignment": "center",
+          "color": "text-slate-400"
+        },
+        {
+          "type": "divider",
+          "style": "gradient"
+        },
+        {
+          "type": "text",
+          "text": "SWIFT • Core Banking Systems • Settlement Engines • Databases",
+          "fontSize": "sm",
+          "alignment": "center",
+          "color": "text-slate-500"
+        }
+      ]
+    },
+    {
+      "id": "scene_2",
+      "title": "The Money Transfer Flow",
+      "description": "When Alice at Bank A sends $500 to Bob at Bank B, the money doesn't move directly. A chain of messaging and settlement systems coordinates the transfer across the banking infrastructure.",
+      "duration": 12,
+      "transition": "slide_right",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#0a1a2a] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🛤️ The Transfer Path",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "text",
+          "text": "Alice ($500) → Bank A → SWIFT → Clearing House → Central Bank → Bank B → Bob",
+          "fontSize": "sm",
+          "alignment": "center",
+          "color": "text-slate-400",
+          "className": "mb-2"
+        },
+        {
+          "type": "node",
+          "label": "Alice 👤",
+          "icon": "👤",
+          "x": "10%",
+          "y": "60%",
+          "size": "sm",
+          "color": "#60a5fa"
+        },
+        {
+          "type": "node",
+          "label": "Bank A 🏦",
+          "icon": "🏦",
+          "x": "25%",
+          "y": "35%",
+          "size": "md",
+          "color": "#60a5fa"
+        },
+        {
+          "type": "node",
+          "label": "SWIFT 📨",
+          "icon": "📨",
+          "x": "43%",
+          "y": "55%",
+          "size": "md",
+          "color": "#f472b6",
+          "pulse": true
+        },
+        {
+          "type": "node",
+          "label": "Clearing 🏛️",
+          "icon": "🏛️",
+          "x": "57%",
+          "y": "30%",
+          "size": "md",
+          "color": "#a78bfa",
+          "pulse": true
+        },
+        {
+          "type": "node",
+          "label": "Central Bank 🏛️",
+          "icon": "🏛️",
+          "x": "75%",
+          "y": "50%",
+          "size": "md",
+          "color": "#34d399"
+        },
+        {
+          "type": "node",
+          "label": "Bank B 🏦",
+          "icon": "🏦",
+          "x": "90%",
+          "y": "35%",
+          "size": "md",
+          "color": "#34d399"
+        },
+        {
+          "type": "animated",
+          "content": "💵",
+          "x": "10%",
+          "y": "60%",
+          "fontSize": "2rem",
+          "animations": [
+            {
+              "type": "move",
+              "waypoints": [
+                { "x": "10%", "y": "60%" },
+                { "x": "25%", "y": "35%" },
+                { "x": "43%", "y": "55%" },
+                { "x": "57%", "y": "30%" },
+                { "x": "75%", "y": "50%" },
+                { "x": "90%", "y": "35%" }
+              ],
+              "duration": 8,
+              "repeat": "infinite",
+              "ease": "easeInOut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_3",
+      "title": "SWIFT Messaging Protocol",
+      "description": "SWIFT doesn't move money — it sends secure messages between 11,000+ financial institutions. Each message follows the ISO 20022 standard, a rich XML-based protocol that ensures every bank interprets the payment instruction identically.",
+      "duration": 10,
+      "transition": "slide_left",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#120825] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "📨 SWIFT & ISO 20022 Messaging",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "text",
+          "text": "SWIFT handles ~40 million messages per day across 200+ countries. The ISO 20022 standard defines a universal financial communication language.",
+          "fontSize": "base",
+          "color": "text-slate-300",
+          "className": "mt-1"
+        },
+        {
+          "type": "callout",
+          "text": "SWIFT processes payment instructions worth $5+ trillion daily — that's ~$3.5 billion per minute",
+          "variant": "highlight",
+          "icon": "🌍"
+        },
+        {
+          "type": "code",
+          "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Document xmlns=\"urn:iso:std:iso:20022:tech:xsd:pacs.008.001.10\">\n  <FIToFICstmrCdtTrf>\n    <GrpHdr>\n      <MsgId>MID-20250321-A1001</MsgId>\n      <CreDtTm>2025-03-21T10:30:00Z</CreDtTm>\n      <NbOfTxs>1</NbOfTxs>\n      <TtlIntrBkSttlmAmt Ccy=\"USD\">500.00</TtlIntrBkSttlmAmt>\n    </GrpHdr>\n    <CdtTrfTxInf>\n      <IntrBkSttlmAmt Ccy=\"USD\">500.00</IntrBkSttlmAmt>\n      <Dbtr>\n        <Nm>Alice Johnson</Nm>\n      </Dbtr>\n      <Cdtr>\n        <Nm>Bob Smith</Nm>\n      </Cdtr>\n    </CdtTrfTxInf>\n  </FIToFICstmrCdtTrf>\n</Document>",
+          "language": "xml",
+          "highlightedLines": [3, 11, 12, 13, 14, 15, 16, 17],
+          "fileName": "pacs.008.001.10.xml"
+        },
+        {
+          "type": "text",
+          "text": "ISO 20022 messages travel through SWIFT's Secure IP Network (SIPN), encrypted end-to-end with TLS 1.3.",
+          "fontSize": "sm",
+          "color": "text-slate-500"
+        }
+      ]
+    },
+    {
+      "id": "scene_4",
+      "title": "Core Banking Software",
+      "description": "Behind every bank is a core banking system — the central software that manages accounts, transactions, ledgers, and customer data. These systems are the backbone of the entire financial infrastructure. The largest players include Fiserv, FIS, Temenos, and Thought Machine.",
+      "duration": 9,
+      "transition": "slide_up",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#0a2810] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "💻 Core Banking Systems",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "text",
+          "text": "These platforms handle: account management, transaction processing, interest calculation, regulatory reporting, and integration with payment networks like SWIFT and Fedwire.",
+          "fontSize": "base",
+          "color": "text-slate-300",
+          "className": "mt-1"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fiserv (DNA, Premier) — 35% of US credit unions",
+            "FIS (Profile, Modern Banking Platform) — 20,000+ clients globally",
+            "Temenos (T24/Transact) — 3,000+ banks in 150+ countries",
+            "Thought Machine (Vault) — Cloud-native, used by JPMorgan & Standard Chartered",
+            "SAP Banking Services — Enterprise tier for top global banks"
+          ],
+          "style": "icon",
+          "icon": "🏗️"
+        },
+        {
+          "type": "callout",
+          "text": "Legacy core banking systems run on COBOL and mainframes — some date back to the 1970s. Modernization is a $100B+ industry trend.",
+          "variant": "warning",
+          "icon": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "scene_5",
+      "title": "The Database Layer",
+      "description": "Every banking transaction touches multiple databases. From the core ledger to real-time fraud detection, the database architecture must be ACID-compliant, highly available, and capable of handling thousands of transactions per second with zero data loss.",
+      "duration": 10,
+      "transition": "slide_left",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#1a0a28] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🗄️ Banking Database Infrastructure",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "text",
+          "text": "Banks use a mix of relational and NoSQL databases, each optimized for specific workloads. The general ledger is almost always a relational system requiring strict ACID guarantees.",
+          "fontSize": "base",
+          "color": "text-slate-300",
+          "className": "mt-1"
+        },
+        {
+          "type": "divider",
+          "style": "dots"
+        },
+        {
+          "type": "list",
+          "items": [
+            "IBM Db2 — The gold standard for core banking, running on z/OS mainframes",
+            "Oracle Database — Real-time payment settlement & fraud detection",
+            "MongoDB — Customer 360 profiles, document-centric data (used by Goldman Sachs)",
+            "PostgreSQL — Increasing adoption for modern fintech platforms",
+            "Redis — Caching, session management, real-time fraud scoring"
+          ],
+          "style": "icon",
+          "icon": "🗄️"
+        },
+        {
+          "type": "callout",
+          "text": "A SWIFT payment message triggers: ledger update → liquidity check → FX conversion → AML screening → settlement — all within sub-second latency",
+          "variant": "info",
+          "icon": "⚡"
+        }
+      ]
+    },
+    {
+      "id": "scene_6",
+      "title": "Settlement Systems",
+      "description": "The final step is settlement — the actual movement of money between bank accounts held at the central bank. Different systems handle different volumes and speeds: RTGS for large-value real-time payments, ACH for batch processing, and FedNow for instant retail payments.",
+      "duration": 8,
+      "transition": "slide_right",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#281805] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🏛️ Settlement Systems Comparison",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "divider",
+          "style": "line"
+        },
+        {
+          "type": "node",
+          "label": "Fedwire 💵\nRTGS\nReal-Time\nLarge Value",
+          "icon": "💵",
+          "x": "20%",
+          "y": "40%",
+          "size": "lg",
+          "color": "#34d399"
+        },
+        {
+          "type": "node",
+          "label": "ACH 🔄\nBatch\nSame-Day\nRetail",
+          "icon": "🔄",
+          "x": "50%",
+          "y": "40%",
+          "size": "lg",
+          "color": "#f472b6"
+        },
+        {
+          "type": "node",
+          "label": "FedNow ⚡\nInstant\n24/7/365\nRetail",
+          "icon": "⚡",
+          "x": "80%",
+          "y": "40%",
+          "size": "lg",
+          "color": "#fbbf24"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fedwire: $4T/day — used for large interbank transfers, securities, and government payments",
+            "ACH: $80B/day — payroll, bill payments, direct deposits (batched daily)",
+            "FedNow: launched 2023 — instant retail payments 24/7/365"
+          ],
+          "style": "bullet",
+          "className": "mt-4"
+        }
+      ]
+    },
+    {
+      "id": "scene_7",
+      "title": "Fraud Detection & AML Systems",
+      "description": "Every transfer is screened in real-time against sanctions lists, suspicious patterns, and behavioral models. These systems process millions of transactions per second using machine learning and rules engines.",
+      "duration": 7,
+      "transition": "slide_up",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#280a0a] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🛡️ Fraud Detection & AML",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "list",
+          "items": [
+            "🧠 Machine Learning models score each transaction in milliseconds",
+            "📋 Real-time sanctions screening (OFAC, UN, EU lists)",
+            "🔗 Graph analysis detects money laundering rings",
+            "📊 Behavioral profiling flags account takeovers",
+            "📝 Automated Suspicious Activity Reports (SARs)"
+          ],
+          "style": "icon",
+          "icon": "•"
+        },
+        {
+          "type": "callout",
+          "text": "JPMorgan spends $1.5B annually on AI-powered fraud detection — processing 10+ billion transactions per year in real-time",
+          "variant": "tip",
+          "icon": "💡"
+        },
+        {
+          "type": "spacer",
+          "height": "0.5rem"
+        },
+        {
+          "type": "text",
+          "text": "This infrastructure layer is invisible to consumers but is the most computationally intensive part of the entire banking stack.",
+          "fontSize": "sm",
+          "alignment": "center",
+          "color": "text-slate-500"
+        }
+      ]
+    },
+    {
+      "id": "scene_8",
+      "title": "Full Architecture Stack",
+      "description": "Here's the complete technology stack behind a single bank transfer. From the mobile app to the mainframe, every layer must be fault-tolerant, auditable, and compliant with regulations like Basel III, SOX, and GDPR.",
+      "duration": 10,
+      "transition": "zoom_in",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#0a1628] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🏗️ Full Banking Tech Stack",
+          "level": "h2",
+          "alignment": "center",
+          "className": "mb-2"
+        },
+        {
+          "type": "divider",
+          "style": "dots"
+        },
+        {
+          "type": "code",
+          "code": "User App / Mobile / Web\n     ↓ HTTPS / TLS 1.3\nAPI Gateway (Kong / AWS API GW)\n     ↓\nCore Banking (Temenos / Fiserv)\n     ↓\nPayment Engine (SWIFT / Fedwire)\n     ↓\nFraud Detection (ML / Rules Engine)\n     ↓\nDatabase Layer\n  ├── Ledger: IBM Db2 on z/OS\n  ├── Customer: PostgreSQL / MongoDB\n  ├── Cache: Redis\n  └── Analytics: Snowflake / Teradata\n     ↓\nSettlement (Fedwire / CHIPS / ACH)",
+          "language": "yaml",
+          "highlightedLines": [5, 7, 9, 11, 12, 13, 14, 15, 17],
+          "fileName": "banking_stack.yaml"
+        },
+        {
+          "type": "callout",
+          "text": "A single $500 transfer touches ~12 software systems, 4 databases, and 2 financial networks before settling",
+          "variant": "info",
+          "icon": "🔍"
+        }
+      ]
+    },
+    {
+      "id": "scene_9",
+      "title": "Key Takeaways",
+      "description": "The banking infrastructure is a marvel of distributed systems engineering. From the mainframe running COBOL to cloud-native core banking engines, from ISO 20022 XML messages to real-time fraud ML models — every layer must be reliable, secure, and auditable. This invisible infrastructure moves trillions of dollars daily with remarkable reliability.",
+      "duration": 8,
+      "transition": "fade",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#050505] via-[#0a2810] to-[#050505]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "🎯 Key Takeaways",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "divider",
+          "style": "gradient"
+        },
+        {
+          "type": "list",
+          "items": [
+            "📨 SWIFT sends instructions — the money settles separately through central bank accounts",
+            "🏗️ Core banking systems (Fiserv, Temenos, Thought Machine) manage the ledger",
+            "🗄️ IBM Db2 on mainframes remains the backbone of global banking databases",
+            "⚡ Fedwire, ACH, and FedNow handle different settlement speeds & values",
+            "🧠 Machine learning screens every transaction for fraud in real-time",
+            "🔒 The entire stack is heavily regulated — Basel III, SOX, GDPR, PCI-DSS"
+          ],
+          "style": "check"
+        },
+        {
+          "type": "spacer",
+          "height": "1rem"
+        },
+        {
+          "type": "text",
+          "text": "Built with TechAnim • 9 slides • Full element system demonstration",
+          "fontSize": "sm",
+          "alignment": "center",
+          "color": "text-slate-600"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "title": "DeepSeek: Running a 284B Model on a Laptop",
+  "fps": 30,
+  "resolution": "1080p",
+  "theme": "dark_minimal",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": "The Impossible Feat",
+      "description": "Imagine running a massive 284 billion parameter AI model\u2014not on a room-sized cloud server, but on a laptop you can carry in your backpack. DeepSeek just made this a reality.",
+      "duration": 10,
+      "transition": "fade",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "284B Model on a Laptop \ud83d\udcbb",
+          "level": "h1",
+          "alignment": "center",
+          "gradient": "from-blue-400 to-emerald-400"
+        },
+        {
+          "type": "spacer",
+          "height": "2rem"
+        },
+        {
+          "type": "node",
+          "label": "Cloud Server \ud83c\udfe2",
+          "icon": "\u274c",
+          "x": "25%",
+          "y": "60%",
+          "size": "md"
+        },
+        {
+          "type": "node",
+          "label": "MacBook Pro \u2705",
+          "icon": "\ud83d\udcbb",
+          "x": "75%",
+          "y": "60%",
+          "size": "lg",
+          "pulse": true
+        },
+        {
+          "type": "animated",
+          "content": "\ud83d\ude80",
+          "x": "50%",
+          "y": "40%",
+          "fontSize": "3rem",
+          "animations": [
+            {
+              "type": "float",
+              "duration": 3,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_2",
+      "title": "DeepSeek V3 Flash",
+      "description": "The model is DeepSeek V3 Flash. It's a 284 billion parameter behemoth with open weights and an MIT license. This means you can download it, ship products on it, and own the intelligence locally.",
+      "duration": 10,
+      "transition": "slide_left",
+      "background": {
+        "type": "solid",
+        "value": "#0f172a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "DeepSeek V3 Flash \ud83d\udc0b",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "list",
+          "items": [
+            "284B Parameters \ud83e\udde0",
+            "Open Weights \ud83d\udcc2",
+            "MIT License \ud83d\udcdc"
+          ],
+          "style": "check"
+        },
+        {
+          "type": "image",
+          "src": "prompt://A stylized blue whale logo in a minimalist software window",
+          "alt": "DeepSeek Logo",
+          "width": "200px",
+          "rounded": "md"
+        }
+      ]
+    },
+    {
+      "id": "scene_3",
+      "title": "The MoE Architecture",
+      "description": "How does a laptop handle 284 billion parameters? It uses 'Mixture-of-Experts' or MoE. Instead of one solid brain, the model is split into many specialized sub-networks called experts.",
+      "duration": 10,
+      "transition": "slide_up",
+      "background": {
+        "type": "solid",
+        "value": "#020617"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Mixture of Experts (MoE) \ud83e\udde0",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "One Big Model",
+          "icon": "\ud83e\udd16",
+          "x": "50%",
+          "y": "30%",
+          "size": "lg"
+        },
+        {
+          "type": "divider",
+          "style": "dots"
+        },
+        {
+          "type": "node",
+          "label": "Expert A",
+          "icon": "\ud83e\uddea",
+          "x": "20%",
+          "y": "70%",
+          "size": "sm"
+        },
+        {
+          "type": "node",
+          "label": "Expert B",
+          "icon": "\u2696\ufe0f",
+          "x": "40%",
+          "y": "70%",
+          "size": "sm"
+        },
+        {
+          "type": "node",
+          "label": "Expert C",
+          "icon": "\ud83c\udfa8",
+          "x": "60%",
+          "y": "70%",
+          "size": "sm"
+        },
+        {
+          "type": "node",
+          "label": "Expert D",
+          "icon": "\ud83d\udcbb",
+          "x": "80%",
+          "y": "70%",
+          "size": "sm"
+        }
+      ]
+    },
+    {
+      "id": "scene_4",
+      "title": "Active vs. Total Parameters",
+      "description": "For any given token, a routing layer selects only a few experts to fire. So while the model is 284 billion parameters total, only about 13 billion are 'active' at any one time. That's the secret to its speed.",
+      "duration": 12,
+      "transition": "zoom_in",
+      "background": {
+        "type": "solid",
+        "value": "#111827"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Compute Efficiency \ud83d\udc06",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "callout",
+          "text": "Total Knowledge: 284B \ud83d\udcda",
+          "variant": "info"
+        },
+        {
+          "type": "callout",
+          "text": "Compute Cost: 13B \u26a1",
+          "variant": "highlight"
+        },
+        {
+          "type": "animated",
+          "content": "\ud83d\udea6",
+          "x": "20%",
+          "y": "50%",
+          "fontSize": "2rem",
+          "animations": [
+            {
+              "type": "move",
+              "waypoints": [
+                {
+                  "x": "20%",
+                  "y": "50%"
+                },
+                {
+                  "x": "80%",
+                  "y": "50%"
+                }
+              ],
+              "duration": 4,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_5",
+      "title": "The 500GB Memory Wall",
+      "description": "But there's a problem: memory. At full precision, this model wants 500 gigabytes of RAM. No consumer laptop has that much space. To solve this, we have to talk about the 76 gigabyte trick.",
+      "duration": 10,
+      "transition": "slide_right",
+      "background": {
+        "type": "solid",
+        "value": "#1e1b4b"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "The Memory Wall \ud83e\uddf1",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "Model Size",
+          "icon": "500GB \ud83d\udcbe",
+          "x": "50%",
+          "y": "40%",
+          "size": "lg",
+          "color": "#ef4444"
+        },
+        {
+          "type": "node",
+          "label": "Laptop RAM",
+          "icon": "16GB \ud83d\udcbb",
+          "x": "50%",
+          "y": "75%",
+          "size": "md",
+          "color": "#3b82f6"
+        },
+        {
+          "type": "animated",
+          "content": "\u26a0\ufe0f",
+          "x": "80%",
+          "y": "40%",
+          "fontSize": "3rem",
+          "animations": [
+            {
+              "type": "pulse",
+              "duration": 1,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_6",
+      "title": "Quantization Explained",
+      "description": "The solution is quantization\u2014shrinking the numbers used for weights. Dropping from 16-bit numbers to 4-bit shrinks the model by four times. But crush it too hard, and the AI starts hallucinating.",
+      "duration": 10,
+      "transition": "zoom_out",
+      "background": {
+        "type": "solid",
+        "value": "#020617"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Quantization \ud83e\udd0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "text",
+          "text": "16-bit weight \u27a1\ufe0f 4-bit weight",
+          "fontSize": "2xl",
+          "alignment": "center"
+        },
+        {
+          "type": "animated",
+          "content": "\ud83d\udce6",
+          "x": "50%",
+          "y": "60%",
+          "fontSize": "4rem",
+          "animations": [
+            {
+              "type": "bounce",
+              "duration": 2,
+              "repeat": "infinite"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Risk: Lower quality / Hallucinations \ud83d\ude35\u200d\ud83d\udcab",
+          "variant": "warning"
+        }
+      ]
+    },
+    {
+      "id": "scene_7",
+      "title": "Asymmetric Quantization",
+      "description": "Instead of crushing everything equally, the creator used asymmetric quantization. He looked at the model and asked: which parts can survive being crushed, and which parts must stay precise?",
+      "duration": 11,
+      "transition": "fade",
+      "background": {
+        "type": "solid",
+        "value": "#0f172a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Smart Squeezing \ud83e\udde0",
+          "level": "h3",
+          "alignment": "center"
+        },
+        {
+          "type": "divider",
+          "style": "line"
+        },
+        {
+          "type": "node",
+          "label": "Precision Layers",
+          "icon": "\ud83c\udfaf",
+          "x": "30%",
+          "y": "60%",
+          "size": "md"
+        },
+        {
+          "type": "node",
+          "label": "Crushed Experts",
+          "icon": "\ud83d\udce6",
+          "x": "70%",
+          "y": "60%",
+          "size": "md"
+        }
+      ]
+    },
+    {
+      "id": "scene_8",
+      "title": "Router vs. Experts",
+      "description": "The experts were squeezed down to a brutal 2-bit precision. But the routing layer\u2014the part that decides which expert to call\u2014stayed at high 8-bit precision. If the router gets stupid, the whole model fails.",
+      "duration": 12,
+      "transition": "slide_left",
+      "background": {
+        "type": "solid",
+        "value": "#1e1b4b"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Router vs Experts \u2696\ufe0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Router: 8-bit (Essential) \ud83e\udde0",
+            "Experts: 2-bit (Redundant) \ud83d\udce6"
+          ],
+          "style": "bullet"
+        },
+        {
+          "type": "animated",
+          "content": "\ud83c\udfaf",
+          "x": "50%",
+          "y": "70%",
+          "fontSize": "3rem",
+          "animations": [
+            {
+              "type": "pulse",
+              "duration": 0.5,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_9",
+      "title": "The DS4 Engine",
+      "description": "To run this, Salvatore Sanfilippo\u2014creator of Redis\u2014built DS4. It's an inference engine written in pure C. It's not a general tool; it's a narrow, highly optimized pipe designed for this exact model.",
+      "duration": 10,
+      "transition": "slide_right",
+      "background": {
+        "type": "solid",
+        "value": "#0a0a0a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "DS4: Pure C Engine \u26a1",
+          "level": "h2",
+          "alignment": "left"
+        },
+        {
+          "type": "code",
+          "code": "static ds4_t *ds4_create(uint32_t cap) {\n ds4_t *d = malloc(sizeof(ds4_t));\n d->cap = cap;\n d->len = 0;\n return d;\n}",
+          "language": "c",
+          "fileName": "engine.c"
+        },
+        {
+          "type": "text",
+          "text": "Built for Correctness over Flexibility \u2705",
+          "fontSize": "lg",
+          "alignment": "right"
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "title": "Interactive Speed",
+      "description": "The result is incredible. On a 128GB MacBook Pro, it hits over 26 tokens per second. That is faster than the average person can read. You have a frontier-scale model answering you instantly, locally.",
+      "duration": 10,
+      "transition": "zoom_in",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#064e3b] to-[#022c22]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "26.68 Tokens/Sec \ud83d\ude80",
+          "level": "h1",
+          "alignment": "center"
+        },
+        {
+          "type": "text",
+          "text": "Faster than you can read. \ud83d\udcd6",
+          "fontSize": "2xl",
+          "alignment": "center"
+        },
+        {
+          "type": "animated",
+          "content": "\u26a1",
+          "x": "50%",
+          "y": "70%",
+          "fontSize": "4rem",
+          "animations": [
+            {
+              "type": "pulse",
+              "duration": 1,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_11",
+      "title": "Tool Calling and Agents",
+      "description": "DS4 isn't just a basic text box. It ships with a built-in HTTP API, tool calling capabilities, and even a dedicated coding agent. It's designed to be a functional part of a production software stack.",
+      "duration": 10,
+      "transition": "slide_up",
+      "background": {
+        "type": "solid",
+        "value": "#111827"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Production Ready \ud83d\udee0\ufe0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "list",
+          "items": [
+            "HTTP API \ud83c\udf10",
+            "Tool Calling \ud83d\udd27",
+            "Coding Agent \ud83e\udd16"
+          ],
+          "style": "check"
+        },
+        {
+          "type": "node",
+          "label": "Your App",
+          "icon": "\ud83d\udcf1",
+          "x": "20%",
+          "y": "70%",
+          "size": "md"
+        },
+        {
+          "type": "animated",
+          "content": "\u2194\ufe0f",
+          "x": "50%",
+          "y": "70%",
+          "fontSize": "2rem",
+          "animations": [
+            {
+              "type": "pulse",
+              "duration": 1,
+              "repeat": "infinite"
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "label": "DS4 Model",
+          "icon": "\ud83e\udde0",
+          "x": "80%",
+          "y": "70%",
+          "size": "md"
+        }
+      ]
+    },
+    {
+      "id": "scene_12",
+      "title": "The KV Cache",
+      "description": "It also features a disk-persistent KV cache. This saves the model's working memory of a conversation to your hard drive. You can close your laptop today and pick up the exact same context tomorrow.",
+      "duration": 10,
+      "transition": "slide_left",
+      "background": {
+        "type": "solid",
+        "value": "#020617"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Persistent Memory \ud83d\udcbe",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "KV Cache",
+          "icon": "\ud83d\udcc2",
+          "x": "50%",
+          "y": "40%",
+          "size": "lg"
+        },
+        {
+          "type": "text",
+          "text": "Context survives across sessions. \ud83d\udd70\ufe0f",
+          "fontSize": "lg",
+          "alignment": "center"
+        },
+        {
+          "type": "animated",
+          "content": "\ud83d\udd0b",
+          "x": "80%",
+          "y": "80%",
+          "fontSize": "2rem",
+          "animations": [
+            {
+              "type": "pulse",
+              "duration": 2,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_13",
+      "title": "The Price of Admission",
+      "description": "While this is a triumph for local AI, it's not cheap. A 128GB MacBook Pro is a four-thousand-dollar machine. The democratization is real, but the price floor is still well above most people's desks.",
+      "duration": 10,
+      "transition": "slide_right",
+      "background": {
+        "type": "solid",
+        "value": "#450a0a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "The Price Floor \ud83d\udcb0",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "text",
+          "text": "$3,199 - $4,000+",
+          "fontSize": "2xl",
+          "alignment": "center",
+          "color": "text-yellow-400"
+        },
+        {
+          "type": "spacer",
+          "height": "1rem"
+        },
+        {
+          "type": "callout",
+          "text": "This won't run on your old ThinkPad. \ud83d\ude45\u200d\u2642\ufe0f",
+          "variant": "warning"
+        }
+      ]
+    },
+    {
+      "id": "scene_14",
+      "title": "Quasi-Frontier Quality",
+      "description": "We also have to be honest about quality. Crushing experts to 2-bit causes some degradation. Reviewers call it 'quasi-frontier'. It's incredibly smart, but it's not quite a replacement for the top cloud models yet.",
+      "duration": 10,
+      "transition": "zoom_out",
+      "background": {
+        "type": "solid",
+        "value": "#18181b"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Quasi-Frontier \u2696\ufe0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "Local DS4",
+          "icon": "\ud83c\udfe0",
+          "x": "30%",
+          "y": "60%",
+          "size": "md"
+        },
+        {
+          "type": "node",
+          "label": "GPT-4 Cloud",
+          "icon": "\u2601\ufe0f",
+          "x": "70%",
+          "y": "60%",
+          "size": "md"
+        },
+        {
+          "type": "text",
+          "text": "The gap is closing, but it's still there. \ud83d\udccf",
+          "fontSize": "base",
+          "alignment": "center"
+        }
+      ]
+    },
+    {
+      "id": "scene_15",
+      "title": "Geopolitics and Risk",
+      "description": "Finally, there's the human element. DeepSeek is a Chinese lab. While the MIT license is permissive, questions about training data provenance and supply-chain risk remain unresolved for enterprise users.",
+      "duration": 10,
+      "transition": "fade",
+      "background": {
+        "type": "solid",
+        "value": "#020617"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Geopolitics & Risk \ud83c\udf0d",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "DeepSeek Lab",
+          "icon": "\ud83c\udde8\ud83c\uddf3",
+          "x": "50%",
+          "y": "50%",
+          "size": "lg"
+        },
+        {
+          "type": "callout",
+          "text": "Data Provenance: UNRESOLVED \u2753",
+          "variant": "warning"
+        }
+      ]
+    },
+    {
+      "id": "scene_16",
+      "title": "Three Rules Broken",
+      "description": "In one month, three rules were broken: giant models no longer require cloud clusters, Chinese models aren't just budget alternatives, and local inference isn't just a hobbyist toy anymore.",
+      "duration": 10,
+      "transition": "slide_up",
+      "background": {
+        "type": "solid",
+        "value": "#0f172a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "3 Broken Rules \ud83d\udee0\ufe0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Cloud isn't mandatory \u274c",
+            "2. Local isn't a toy \u274c",
+            "3. Open source is catching up \u274c"
+          ],
+          "style": "numbered"
+        }
+      ]
+    },
+    {
+      "id": "scene_17",
+      "title": "The New Default",
+      "description": "The revolution is here. If you've been paying per-token API bills for summarization or coding tasks, you now have a credible path to run those models in-house. Zero API bills, total privacy.",
+      "duration": 10,
+      "transition": "zoom_in",
+      "background": {
+        "type": "gradient",
+        "value": "from-[#1e1b4b] to-[#000000]"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "Zero API Bills \ud83d\udcb8",
+          "level": "h1",
+          "alignment": "center",
+          "gradient": "from-emerald-400 to-cyan-400"
+        },
+        {
+          "type": "divider",
+          "style": "dots"
+        },
+        {
+          "type": "text",
+          "text": "Total Privacy. Total Control. \ud83e\uddbe",
+          "fontSize": "2xl",
+          "alignment": "center"
+        },
+        {
+          "type": "animated",
+          "content": "\ud83d\udcb0",
+          "x": "50%",
+          "y": "75%",
+          "fontSize": "3rem",
+          "animations": [
+            {
+              "type": "fade",
+              "duration": 1,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_18",
+      "title": "Final Verdict",
+      "description": "DeepSeek running locally is the first time a serious engineer might reach for a local model for serious work. The gap has closed, and the way we build with AI just changed forever.",
+      "duration": 12,
+      "transition": "fade",
+      "background": {
+        "type": "solid",
+        "value": "#0a0a0a"
+      },
+      "elements": [
+        {
+          "type": "heading",
+          "text": "A Durable Shift \ud83c\udfd7\ufe0f",
+          "level": "h2",
+          "alignment": "center"
+        },
+        {
+          "type": "node",
+          "label": "Local AI",
+          "icon": "\ud83d\udcbb",
+          "x": "50%",
+          "y": "40%",
+          "size": "lg",
+          "pulse": true
+        },
+        {
+          "type": "text",
+          "text": "The frontier is now on your desk. \ud83c\udf0d",
+          "fontSize": "xl",
+          "alignment": "center"
+        },
+        {
+          "type": "animated",
+          "content": "\u2728",
+          "x": "20%",
+          "y": "20%",
+          "fontSize": "2rem",
+          "animations": [
+            {
+              "type": "float",
+              "duration": 4,
+              "repeat": "infinite"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
